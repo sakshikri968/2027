@@ -18,7 +18,7 @@ const CONFIG = {
   reasons: [
     'Your smile can fix even my hardest days in seconds.',
     'The way you care about the smallest little things.',
-    'Because every ordinary moment feels magical with you.'
+    'And honestly, I dont even know why I love you this much—I just do, and it keeps getting harder to explain."'
   ],
 
   letter: `My favourite person,
