@@ -2,9 +2,9 @@
 //  ✏️  SIRF YAHAN APNE NAAM, DATE AUR MESSAGES EDIT KARO
 // =========================================================
 const CONFIG = {
-  yourName: 'Your Name',          // Apna naam
-  partnerName: 'My Love',         // Unka naam
-  relationship: 'Girlfriend',     // Girlfriend / Boyfriend / Best Friend / Soulmate
+  yourName: 'pglu',          // Apna naam
+  partnerName: 'meri gydiya',         // Unka naam
+  relationship: 'wife',     // Girlfriend / Boyfriend / Best Friend / Soulmate
   metDate: '2024-06-03',          // YYYY-MM-DD (03 June 2024)
 
   // Apni 4 photos 'photos/' folder me 1.jpg, 2.jpg, 3.jpg, 4.jpg naam se rakho
@@ -41,7 +41,7 @@ Happy New Year.`,
 
   promises: [
     'More random late-night talks & endless laughter together.',
-    'More food dates, adventures & unforgettable memories.',
+    'I will listen to everything you say and understand without giving any advice.',
     'Always standing by your side, no matter what comes next.'
   ],
 
